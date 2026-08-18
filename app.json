@@ -1,9 +1,9 @@
 {
-  "name": "GAAJU-MD ULTRA",
+  "name": "🆃︎🅰︎🅼︎🅸︎🅼︎|🅱︎🅱︎🆉︎",
   "description": "A powerful WhatsApp bot with 255+ commands — AI, Games, Group Management, Media Tools, Anti-ViewOnce, Auto-reactions & more. Built with Baileys & Node.js.",
   "image": "https://raw.githubusercontent.com/Xchristech2/GAAJU-MD-ULTRA/main/assets/xd-logo.jpg",
   "logo": "https://raw.githubusercontent.com/Xchristech2/GAAJU-MD-ULTRA/main/assets/xd-logo.jpg",
-  "repository": "https://github.com/Xchristech2/GAAJU-MD-ULTRA",
+  "repository": "https://github.com/goatbotv420-create/What-s-app-update-bot.git",
   "keywords": [
     "whatsapp",
     "bot",
@@ -19,32 +19,32 @@
     },
     "OWNER_NUMBER": {
       "description": "Your WhatsApp number with country code, no + (e.g. 2348069675806)",
-      "value": "",
+      "value": "8801322962662",
       "required": true
     },
     "PREFIX": {
       "description": "Bot command prefix (e.g. . or , or ! or /)",
-      "value": ".",
+      "value": "." , "/",
       "required": false
     },
     "BOT_NAME": {
       "description": "Name of your bot",
-      "value": "GAAJU-MD ULTRA",
+      "value": "🆈︎🅾︎🆄︎🆁︎|🅲︎🆁︎🅰︎🆂︎🅷︎",
       "required": false
     },
     "OWNER_NAME": {
       "description": "Your name shown in menus",
-      "value": "",
+      "value": "🆃︎🅰︎🅼︎🅸︎🅼︎|🅱︎🅱︎🆉︎",
       "required": false
     },
     "MODE": {
       "description": "public = everyone can use | private = owner only",
-      "value": "public",
+      "value": "private",
       "required": false
     },
     "TIME_ZONE": {
       "description": "Timezone for time commands (e.g. Africa/Lagos, America/New_York, Asia/Kolkata)",
-      "value": "Africa/Lagos",
+      "value": "Bangladesh/Comilla",
       "required": false
     },
     "OPENAI_API_KEY": {
